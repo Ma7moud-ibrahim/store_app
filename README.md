@@ -1,43 +1,31 @@
 # 🛍️ App Store
 
-A modern Flutter e-commerce application built to demonstrate a complete shopping experience, including user authentication, profile management, product browsing, shopping cart functionality, and real-time location tracking.
+A Flutter e-commerce app that shows a full shopping flow: phone sign-in, user profile, product browsing by category, search, and a shopping cart.
 
 ## ✨ Features
 
 ### 🔐 Authentication & Registration
-- Phone number authentication using Firebase Authentication.
-- OTP-based phone verification.
+- Phone number authentication with Firebase Authentication.
+- OTP verification.
 - New user registration flow.
-- Secure user authentication.
-- User profile setup after registration.
 
 ### 👤 User Profile
-- Create and manage user profiles.
-- Add and update profile information.
-- Upload a profile picture using the camera or gallery.
-- Display saved user information.
-- Facebook profile synchronization.
+- Create and edit the user profile.
+- Pick a profile picture from the camera or gallery.
+- Show the saved user information.
 
 ### 🛒 E-Commerce
 - Browse products fetched from a REST API.
-- View product details.
-- Add products to the shopping cart.
-- Manage cart items.
 - Product categories.
 - Search for products.
-
-### 📍 Location & Maps
-- Display the user's current location.
-- Real-time location tracking.
-- Interactive Google Maps integration.
-- Location permissions handling.
+- View product details.
+- Add products to the cart and manage cart items.
+- Add and update products.
 
 ### 🎨 UI & UX
-- Clean and responsive Flutter UI.
 - Reusable custom widgets.
-- Form validation.
-- Loading states and user feedback.
-- Custom navigation and bottom navigation bar.
+- Form validation and loading states.
+- Bottom navigation bar.
 
 ---
 
@@ -45,25 +33,12 @@ A modern Flutter e-commerce application built to demonstrate a complete shopping
 
 | Technology | Purpose |
 |------------|---------|
-| **Flutter** | Cross-platform mobile development |
-| **Dart** | Programming language |
-| **Firebase Authentication** | Phone & OTP authentication |
+| **Flutter / Dart** | Cross-platform mobile development |
+| **Firebase Authentication** | Phone and OTP sign-in |
 | **Cloud Firestore** | User data storage |
-| **Google Maps** | Map and location visualization |
-| **Geolocator** | Device location services |
+| **HTTP** | REST API communication |
 | **Image Picker** | Camera and gallery image selection |
-| **Facebook Auth** | Facebook authentication/profile synchronization |
-| **REST API** | Product data |
-| **HTTP** | API communication |
-
-### Main Packages
-
-- [`image_picker`](https://pub.dev/packages/image_picker)
-- [`flutter_facebook_auth`](https://pub.dev/packages/flutter_facebook_auth)
-- [`google_maps_flutter`](https://pub.dev/packages/google_maps_flutter)
-- [`geolocator`](https://pub.dev/packages/geolocator)
-- [`firebase_auth`](https://pub.dev/packages/firebase_auth)
-- [`cloud_firestore`](https://pub.dev/packages/cloud_firestore)
+| **Pinput / Country Picker** | OTP input and country selection |
 
 ---
 
@@ -74,33 +49,20 @@ A modern Flutter e-commerce application built to demonstrate a complete shopping
 <table>
   <tr>
     <td align="center">
-      <img width="200" alt="Country" src="https://github.com/user-attachments/assets/d7a5ce7d-fdf1-4b07-8787-ebe2cd780edf" /><br/>
-      <sub><b></b></sub>
+      <img width="150" alt="Country" src="https://github.com/user-attachments/assets/d7a5ce7d-fdf1-4b07-8787-ebe2cd780edf" /><br/>
+      <sub><b>Country</b></sub>
     </td>
     <td align="center">
-      <img width="200" alt="Login" src="https://github.com/user-attachments/assets/5942ad0a-0139-4571-be70-13e4f4f1ab61" /><br/>
-      <sub><b></b></sub>
+      <img width="150" alt="Registration" src="https://github.com/user-attachments/assets/3f5713e6-c87f-4d09-a1fd-0b4a244f52c7" /><br/>
+      <sub><b>Registration</b></sub>
     </td>
-    <td align="center">
-      <img width="200" alt="Registration" src="https://github.com/user-attachments/assets/3f5713e6-c87f-4d09-a1fd-0b4a244f52c7" /><br/>
-      <sub><b></b></sub>
-    </td>
-  </tr>
-  <tr>
     <td align="center">
       <img width="150" alt="Password" src="https://github.com/user-attachments/assets/169c8aef-11da-46ec-82dd-4cdc2002a78d" /><br/>
-      <sub><b></b></sub>
+      <sub><b>Password</b></sub>
     </td>
     <td align="center">
       <img width="150" alt="Image Picker" src="https://github.com/user-attachments/assets/e01a7460-86b4-4ce7-9491-7c3b297afdeb" /><br/>
-      <sub><b></b></sub>
-    </td>
-    <td align="center">
-      <img width="150" alt="Facebook Sync" src="https://github.com/user-attachments/assets/3c9b56e7-d57b-4a1b-a2a7-5f39d062384f" /><br/>
-      <sub><b></b></sub>
-      <td align="center">
-      <img width="150" alt="Home" src="https://github.com/user-attachments/assets/169c8aef-11da-46ec-82dd-4cdc2002a78d" /><br/>
-      <sub><b></b></sub>
+      <sub><b>Image Picker</b></sub>
     </td>
   </tr>
 </table>
@@ -109,47 +71,41 @@ A modern Flutter e-commerce application built to demonstrate a complete shopping
 
 <table>
   <tr>
-    </td>
     <td align="center">
       <img width="150" alt="Product Details" src="https://github.com/user-attachments/assets/62d608d2-36c2-4f31-baf9-7f9e27d4c675" /><br/>
-      <sub><b></b></sub>
+      <sub><b>Product Details</b></sub>
     </td>
     <td align="center">
       <img width="150" alt="Cart" src="https://github.com/user-attachments/assets/a1a58dec-e86c-4008-b1ac-cb7a1334f828" /><br/>
-      <sub><b></b></sub>
-      <td align="center">
-      <img width="150" alt="Profile" src="https://github.com/user-attachments/assets/47d92354-e969-4acd-b61f-c6bc16c5fdf3" /><br/>
-      <sub><b></b></sub>
+      <sub><b>Cart</b></sub>
     </td>
     <td align="center">
-      <img width="150" alt="Live Location" src="https://github.com/user-attachments/assets/37d5c249-d67f-425c-9837-301fd9eea166" /><br/>
-      <sub><b></b></sub>
+      <img width="150" alt="Profile" src="https://github.com/user-attachments/assets/47d92354-e969-4acd-b61f-c6bc16c5fdf3" /><br/>
+      <sub><b>Profile</b></sub>
     </td>
-    </td>
-  </tr>
-</table>
-
-### Profile & Location
-
-<table>
-  <tr>
-    
   </tr>
 </table>
 
 ---
 
-## 🏗️ Architecture & Project Structure
-
-The project follows a modular structure with reusable widgets, models, services, and screens.
+## 🏗️ Project Structure
 
 ```text
 lib/
-├── assets/
-│   └── images/
+├── assets/images/
 ├── helper/
 ├── models/
 ├── screens/
 ├── services/
 ├── widget/
 └── main.dart
+```
+
+---
+
+## ▶️ Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
