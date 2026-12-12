@@ -12,7 +12,7 @@ import 'package:flutter/material.dart';
 
 import 'package:app_store/screens/category_page.dart';
 import 'package:app_store/screens/home_page.dart';
-import 'package:app_store/screens/ubdate_product_page.dart';
+import 'package:app_store/screens/update_product_page.dart';
 import 'package:app_store/screens/bottom_navigation_bar.dart';
 
 void main() async {
@@ -27,7 +27,7 @@ class AppStore extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'App Store',
+      title: 'Store App',
       debugShowCheckedModeBanner: false,
       initialRoute: LoginPage.id,
       routes: {

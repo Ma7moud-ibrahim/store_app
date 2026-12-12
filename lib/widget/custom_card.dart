@@ -1,5 +1,5 @@
 import 'package:app_store/models/product_model.dart';
-import 'package:app_store/screens/ubdate_product_page.dart';
+import 'package:app_store/screens/update_product_page.dart';
 import 'package:flutter/material.dart';
 
 class CustomCard extends StatelessWidget {
